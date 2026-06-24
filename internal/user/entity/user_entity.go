@@ -1,9 +1,10 @@
 package entity
 
 type User struct {
-	ID        string
-	Name      string
-	Email     string
-	Password  string
-	CompanyID *string
+	ID        string  `json:"id"`
+	Name      string  `json:"name"`
+	Email     string  `json:"email"`
+	Password  string  `json:"password"`
+	CompanyID *string `json:"company_id"`
 }
+	
