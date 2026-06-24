@@ -1,7 +1,9 @@
 package main
 
 import (
+	"gin-playgroud/pkg/database"
 	"net/http"
+
 	"github.com/gin-gonic/gin"
 )
 
@@ -15,5 +17,6 @@ func main() {
 		})
 	})
 
+	database.Connection()
 	r.Run(":9000")
 }
