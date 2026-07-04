@@ -7,4 +7,3 @@ type User struct {
 	Password  string  `json:"password"`
 	CompanyID *string `json:"company_id"`
 }
-	
